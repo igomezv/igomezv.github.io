@@ -49,7 +49,7 @@ Funded by the CONACYT National Postdoctoral Grant. <br>
 ---
 
 - **2026 (1 month) — Visiting researcher**. <br>
-<span class="publication-contributions" markdown="span">[Centro de Astrofísica da Universidade do Porto (CAUP)](https://astro.up.pt/caup/index.php?WID=133&CID=1&year=2026&Lang=uk), Porto, Portugal. <br>
+<span class="publication-contributions" markdown="span">[Centro de Astrofísica da Universidade do Porto (CAUP)](https://estrelas.iastro.pt/en/visitors-programme/), Porto, Portugal. <br>
 *Stellar Variability with Machine Learning*. <br>
 Secondment under the MSCA-COFUND ALLIES programme. <br>
 Host: [Tiago Campante](https://tlcampante.wixsite.com/mysite).</span>
@@ -137,7 +137,8 @@ Duration: 192 hours.</span>
 - [Physics of the Dark Universe](https://www.sciencedirect.com/journal/physics-of-the-dark-universe) 
 - [European Physical Journal C](https://link.springer.com/journal/10052)
 - [Astronomy and Computing](https://www.sciencedirect.com/journal/astronomy-and-computing) 
-- [Indian Journal of Physics](https://link.springer.com/journal/12648) 
+- [Indian Journal of Physics](https://link.springer.com/journal/12648)
+- [IEEE Canadian Journal of Electrical and Computer Engineering](http://journal.ieee.ca/en/)
 - [Ciencia ergo-sum](https://cienciaergosum.uaemex.mx) 
 - [Frontiers in Public Health](https://www.frontiersin.org/articles/10.3389/fpubh.2022.939758/full)
 
