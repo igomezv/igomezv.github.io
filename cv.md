@@ -144,7 +144,7 @@ Duration: 192 hours.</span>
 
 ### Review and evaluation activities
 
-- **Program committee (reviewer)**: [MICAI 2026](https://micai.org/2026/), [COMIA 2026](http://smia.itmorelos.mx/reconocimientos_comia/revisores2026.php?idn=MTEw).
+- **Program committee (reviewer)**: [MICAI 2026](https://micai.org/2026/#:~:text=Program%20Committee), [COMIA 2026](https://comia.com.mx/2027/#:~:text=COMITE%20DE%20PROGRAMA).
 - **Book reviewer**: CRC Press (2025).
 - **Grant evaluator**: [*Internal Research Grants Programme*, University of Malta (2025)](https://www.dropbox.com/scl/fi/efw1yucijonrxu12g69mp/Malta_Reviewer_Certification.pdf?rlkey=vtkbl05zebisyvw1z36u51c7u&st=hhzv4mt8&dl=0), and CONACYT postdoctoral grants (2023).
 
