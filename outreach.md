@@ -15,7 +15,7 @@ title: Outreach
 ## Textbooks
 
 - [Medel Esquivel, R., García Salcedo, R. & **Gómez Vargas, I.** (2020). *Matemáticas III. Serie Travesías*. Ediciones Castillo. ISBN: 978-607-540-522-3.](https://www.amazon.com.mx/Matem%C3%A1ticas-Ricardo-Garc%C3%ADa-Salcedo-Esquivel/dp/6075405224)  
-  A mathematics textbook for Mexican high schools, approved by the Secretaría de Educación Pública (SEP) and included in the CONALITEG repository.
+  A mathematics textbook for Mexican high schools, approved by the Secretaría de Educación Pública (SEP) and included in the CONALITEG repository in [2021-2022](https://sidof.segob.gob.mx/notas/docFuente/5622993) and [2022-2023](https://sidof.segob.gob.mx/notas/docFuente/5656486).
 
 ![Figura](https://igomezv.github.io/assets/img/mateTravesias.png){: .mx-auto.d-block :}
 
