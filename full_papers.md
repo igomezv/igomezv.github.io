@@ -58,7 +58,7 @@ Complete list of publications.
 <li markdown="1">
 
 [**Gómez-Vargas, I.**, Andrade, J. B., & Vázquez, J. A. (2023). Neural networks optimized by genetic algorithms in cosmology. Physical Review D. 107(4), 043509.](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.107.043509) <br>
-<span class="publication-contributions" markdown="span">**Role:** Lead author. Developed and implemented the methodology, conducted the analysis, and created the associated [nnogada framework](https://github.com/igomezv/nnogada). <br>
+<span class="publication-contributions" markdown="span">**Role:** Lead author and corresponding author. Developed and implemented the methodology, conducted the analysis, and created the associated [nnogada framework](https://github.com/igomezv/nnogada). <br>
 **Contribution to the field:** Used genetic algorithms to optimise neural-network architectures for cosmological regression. Across distance-modulus reconstruction, quintessence inference, and photometric-redshift prediction, the optimised networks outperformed those selected by grid search.</span>
 
 </li>
