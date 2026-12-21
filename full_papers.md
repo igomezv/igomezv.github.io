@@ -173,7 +173,13 @@ Complete list of publications.
 
 ## Outreach, education, and science communication
 
-<ol reversed start="5" markdown="1">
+<ol reversed start="6" markdown="1">
+
+<li markdown="1">
+
+[**Gómez-Vargas, I.** (2026). *¿Qué puede hacer la inteligencia artificial por la astrofísica?*. IAA: Información y Actualidad Astronómica, 80.](https://www.iaa.csic.es/reportajes/que-puede-hacer-la-inteligencia-artificial-por-la-astrofisica/)
+
+</li>
 <li markdown="1">
 
 [Medel Esquivel, R., **Gómez-Vargas, I.**, Vázquez, J. A., & Salcedo, R. G. (2021). *An introduction to Markov chain Monte Carlo*. Boletín de Estadística e Investigación Operativa, 37(1), 47–74.](https://www.researchgate.net/publication/350485874_An_introduction_to_Markov_Chain_Monte_Carlo) <br>

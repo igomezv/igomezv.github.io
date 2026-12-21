@@ -31,6 +31,8 @@ Additional educational materials, including teacher and student guides, can be f
 
 ## Outreach papers
 
+- [**Gómez-Vargas, I.** (2026). *¿Qué puede hacer la inteligencia artificial por la astrofísica?*. IAA: Información y Actualidad Astronómica, 80.](https://www.iaa.csic.es/reportajes/que-puede-hacer-la-inteligencia-artificial-por-la-astrofisica/)· [Revista completa (PDF)](https://www.iaa.csic.es/core/uploads/2026/12/REVISTA-80_paginas.pdf).
+
 - [Medel Esquivel, R., **Gómez-Vargas, I.**, Vázquez, J. A., & Salcedo, R. G. (2021). *An introduction to Markov chain Monte Carlo*. Boletín de Estadística e Investigación Operativa, 37(1), 47–74.](https://www.researchgate.net/publication/350485874_An_introduction_to_Markov_Chain_Monte_Carlo)
 
 - [Medel-Esquivel, R., **Gómez-Vargas, I.**, García-Salcedo, R., & Vázquez, J. A. (2021). *A Simple Estimation of the Size of Carbon Atoms Using a Pencil Lead*. The Physics Teacher, 59(6), 480–481.](https://aapt.scitation.org/doi/full/10.1119/10.0006135?casa_token=BE9FYdTwF0MAAAAA%3AddmWH4-Q-HSKcmdfN0XpYaVOf3mrE2asvvt_d-NRiEMuaktvW1dlQ8LC0IHnllappZWfCfwS7g45YA)
