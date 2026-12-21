@@ -31,7 +31,7 @@ Additional educational materials, including teacher and student guides, can be f
 
 ## Outreach papers
 
-For related publications, see the [Outreach, Education and Science communication subsection](https://igomezv.github.io/full_papers/#outreach-education-and-science-communication).
+For related publications, see the <u><a href="https://igomezv.github.io/full_papers/#outreach-education-and-science-communication">Outreach, Education and Science Communication</a></u> subsection.
 
 ----------
 
