@@ -177,7 +177,7 @@ Complete list of publications.
 
 <li markdown="1">
 
-[**Gómez-Vargas, I.** (2026). *¿Qué puede hacer la inteligencia artificial por la astrofísica?*. IAA: Información y Actualidad Astronómica, 80.](https://www.iaa.csic.es/reportajes/que-puede-hacer-la-inteligencia-artificial-por-la-astrofisica/)
+[**Gómez-Vargas, I.** (2026). *¿Qué puede hacer la inteligencia artificial por la astrofísica?* IAA: Información y Actualidad Astronómica, 80.](https://www.iaa.csic.es/reportajes/que-puede-hacer-la-inteligencia-artificial-por-la-astrofisica/)
 
 </li>
 <li markdown="1">
