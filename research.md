@@ -7,13 +7,13 @@ title: Research
 - [Stellar Variability and Exoplanet Detection](#stellar-variability-and-exoplanet-detection)
 - [Astrophysical Statistical Inference](#astrophysical-statistical-inference)
 
+**Further information:** [<u>Publications</u>](/full_papers/) · [<u>Open-source code</u>](/code/) · [<u>Presentations</u>](/full_presentations/) · [<u>CV</u>](/cv/)
+
 ---
 
 ## Research Overview
 
 My research focuses on developing tailored methodologies and computational frameworks that integrate machine learning and statistical inference to extract reliable physical information from complex astronomical data. A central motivation throughout my work is to address the challenges posed by limited observations, measurement uncertainties, computational constraints, and weak signals. Initially centred on reconstructing cosmological observables and Bayesian inference, my research has expanded to stellar spectroscopy, exoplanet detection, and stellar variability. I combine neural-network, evolutionary, and probabilistic approaches with systematic hyperparameter optimisation and physically informed validation, where even small modelling biases can significantly affect the physical interpretation of results.
-
-**Further information:** [<u>Publications</u>](/full_papers/) · [<u>Open-source code</u>](/code/) · [<u>Presentations</u>](/full_presentations/) · [<u>CV</u>](/cv/)
 
 ---
 
