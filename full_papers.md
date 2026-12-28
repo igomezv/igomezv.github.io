@@ -138,7 +138,7 @@ title: Publications
 
 ## Conference proceedings
 
-<ol reversed start="5" markdown="1">
+<ol reversed start="6" markdown="1">
 <li markdown="1">
 
 [**Gómez-Vargas, I.**, Esquivel, R. M., García-Salcedo, R., & Vázquez, J. A. (2021). Neural network within a Bayesian inference framework. *Journal of Physics: Conference Series*, 1723(1), 012022.](https://iopscience.iop.org/article/10.1088/1742-6596/1723/1/012022/meta) 
