@@ -143,10 +143,6 @@ title: Publications
 
 [**Gómez-Vargas, I.**, Esquivel, R. M., García-Salcedo, R., & Vázquez, J. A. (2021). Neural network within a Bayesian inference framework. *Journal of Physics: Conference Series*, 1723(1), 012022.](https://iopscience.iop.org/article/10.1088/1742-6596/1723/1/012022/meta) 
 
-</li>
-<li markdown="1">
-
-[Vázquez, J. A., Medel Esquivel, R., & **Gómez-Vargas, I.** (2019). *Cosmología observacional con Redes Neuronales Artificiales*. Memorias de la XXVII Escuela de Verano en Física, UNAM, pp. 89–94.](https://www.fis.unam.mx/~javazquez/papers/C5_Memorias_Escuela_de_Verano_2019.pdf#page=96) ISSN: 2594-2697.
 
 </li>
 <li markdown="1">
@@ -158,6 +154,11 @@ title: Publications
 
 [Toledo, M. R., Vázquez, E. R., García-Salcedo, R., **Gómez-Vargas, I.**, Uruchurtu, E. S., & Rivera-Montalvo, T. (2021). Data Mining applied to interventional cardiology procedures. *Journal of Physics: Conference Series*, 1723(1), 012034.](https://iopscience.iop.org/article/10.1088/1742-6596/1723/1/012034/meta) <br>
 <span class="publication-contributions" markdown="span">Advised the first author (undergraduate student) on the data-mining analysis.</span>
+
+</li>
+<li markdown="1">
+
+[Vázquez, J. A., Medel Esquivel, R., & **Gómez-Vargas, I.** (2019). *Cosmología observacional con Redes Neuronales Artificiales*. Memorias de la XXVII Escuela de Verano en Física, UNAM, pp. 89–94.](https://www.fis.unam.mx/~javazquez/papers/C5_Memorias_Escuela_de_Verano_2019.pdf#page=96) ISSN: 2594-2697.
 
 </li>
 <li markdown="1">
