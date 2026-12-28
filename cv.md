@@ -55,12 +55,12 @@ Secondment under the MSCA-COFUND ALLIES programme. <br>
 Host: [Tiago Campante](https://tlcampante.wixsite.com/mysite).</span>
 
 - **2025 (1 week) — Invited researcher**. <br>
-<span class="publication-contributions" markdown="span">Instituto de Ciencias del Espacio (ICE-CSIC), Barcelona, Spain. <br>
+<span class="publication-contributions" markdown="span">Instituto de Ciencias del Espacio (ICE-CSIC), Spain. <br>
 *Deep Learning in Exoplanet Detection*. <br>
 Host: Manuel Perger.</span>
 
 - [**2020 (8 months) — Visiting PhD student**.](https://handley-lab.co.uk/group/) <br>
-<span class="publication-contributions" markdown="span">[Kavli Institute for Cosmology, University of Cambridge, United Kingdom.](https://handley-lab.co.uk/group/) <br>
+<span class="publication-contributions" markdown="span">[KICC, University of Cambridge, UK.](https://handley-lab.co.uk/group/) <br>
 [*Bayesian Inference and Reversible Nested Sampling*.](https://www.dropbox.com/scl/fi/myj362tlw6bnsktidc7t3/2letters_Camb_Handley.pdf?rlkey=nez29to3vxa9juydfbb87aa3g&dl=0) <br>
 Conducted remotely due to the COVID-19 pandemic. <br>
 Host: [Will Handley](https://www.willhandley.co.uk/).</span>
