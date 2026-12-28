@@ -49,7 +49,7 @@ Funded by the CONACYT National Postdoctoral Grant. <br>
 ---
 
 - **2026 (1 month) — Visiting researcher**. <br>
-<span class="publication-contributions" markdown="span">[Centro de Astrofísica da Universidade do Porto (CAUP)](https://estrelas.iastro.pt/en/visitors-programme/), Porto, Portugal. <br>
+<span class="publication-contributions" markdown="span">[Centro de Astrofísica da Universidade do Porto (CAUP)](https://estrelas.iastro.pt/en/visitors-programme/), Portugal. <br>
 *Stellar Variability with Machine Learning*. <br>
 Secondment under the MSCA-COFUND ALLIES programme. <br>
 Host: [Tiago Campante](https://tlcampante.wixsite.com/mysite).</span>
