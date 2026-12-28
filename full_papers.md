@@ -3,7 +3,7 @@ layout: page
 title: Publications
 ---
 
-Complete list of publications.
+16 research articles (10 led or co-led), 5 conference proceedings, and 6 publications in outreach, education, and science communication.
 
 - [Research articles](#research-articles)
   - [Led and co-led](#led-and-co-led)
