@@ -26,7 +26,7 @@ Joint affiliation: [Instituto de Ciencias del Espacio (ICE-CSIC)](https://www.ic
 Funded by the *Horizon Europe MSCA-COFUND* <br>
 [ALLIES programme (Grant Agreement No. 101126626)](https://cordis.europa.eu/project/id/101126626). <br>
 **Project:** [Machine Learning for Stellar Observations and Exoplanet Detection in Preparation for the PLATO Mission](https://aihub.csic.es/allies-cofund-big-data-analysis-techniques-applied-to-simulated-data-for-the-preparation-of-the-space-mission-plato/). <br>
-**Supervisors:** [Javier Pascual Granado](https://scholar.google.com/citations?user=_2zmif4AAAAJ&hl=es) and [Aldo Serenelli](https://sites.google.com/view/aserenelli/home).</span>
+**Supervisors:** [Javier Pascual Granado](https://scholar.google.com/citations?user=_2zmif4AAAAJ&hl=es) and [Aldo Serenelli](https://aldoserenelli.github.io/).</span>
 
 - [**2023–2025 — Postdoctoral researcher**.](https://www.unige.ch/sciences/astro/exoplanets/team/former-members/gomez-vargas-isidro) <br>
 <span class="publication-contributions" markdown="span">Geneva Observatory, Department of Astronomy, University of Geneva, Switzerland. <br>
